@@ -1,0 +1,10 @@
+# Environment — contains secrets, never commit
+.env
+
+# Composer dependencies
+vendor/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
